@@ -1,23 +1,46 @@
-# Mitun Manav G Y
+<p>
+<a href="https://mitun.oddlybuilt.in/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
+    <img src="./assets/dusk.svg" width="100%" alt="Mitun Manav G Y — a rooftop coder and a cat above the city at dusk.">
+  </picture>
+</a>
+</p>
 
-I'm a business student at VIT Vellore. I build apps for Windows, Android TV and the web, and ship them so people can use them. You can see more of my work on my [portfolio](https://mitun.oddlybuilt.in/) or reach me on [LinkedIn](https://linkedin.com/in/mitun-manav-g-y).
+I’m Mitun. I study business at VIT Vellore and build apps for Windows, Android TV and the web.
 
-## Selected projects
+[Portfolio](https://mitun.oddlybuilt.in/) · [LinkedIn](https://www.linkedin.com/in/mitun-manav-g-y/)
 
-- **Phone Backup** — Windows app that copies your Android photos to your PC in ordinary folders, with no cloud or account. [Get it](https://phonebackup.oddlybuilt.in/download) · [Source](https://github.com/mitunmanav/phone-backup)
-- **Nearhome** — A grandparent starts a story in their own language; the child calls to hear the ending. [Try the sample family](https://nearhome.oddlybuilt.in/demo) · [Source](https://github.com/mitunmanav/Nearhome)
-- **Sonora** — A quieter Android TV home screen that stays quick on a low-memory TV stick. [See it](https://mitunmanav.github.io/sonora) · [Source](https://github.com/mitunmanav/sonora)
-- **Games** — [Crowd Clash](https://crowdclash.oddlybuilt.in) for survey questions and [Sweet Crush](https://sweetcrush.oddlybuilt.in) for offline puzzles.
+### <img src="./assets/phone.png" width="30" height="30" align="absmiddle" alt=""> Phone Backup
 
-## Open source
+Phone Backup saves your Android files in regular folders on Windows. You can browse your photos without the app.
 
-- [Apps Autopsy](https://github.com/mitunmanav/apps-autopsy) — Teardown reports of real software: what apps and binaries actually do, from static analysis.
-- [Everything AI](https://github.com/mitunmanav/everything-ai) — A Codex skill that turns a vague "do everything" request into safe scope, defaults, memory and AI observability.
+[Download](https://phonebackup.oddlybuilt.in/download) · [Source code](https://github.com/mitunmanav/phone-backup)
 
-I also proposed a change to OpenCode to clarify that its model visibility switches only hide models from the picker instead of disabling them: [OpenCode #75980](https://github.com/anomalyco/opencode/pull/75980).
+### <img src="./assets/tv.png" width="30" height="30" align="absmiddle" alt=""> Sonora
 
-## GitHub stats
+I built Sonora so my TV would open straight to my apps. It’s a lightweight home screen for Android TV with no ads.
 
-![GitHub stats for mitunmanav: commits, pull requests, issues, stars and contributions](https://github-readme-stats-fast.vercel.app/api?username=mitunmanav&show_icons=true&theme=github_dark&hide_border=true)
+[See Sonora](https://mitunmanav.github.io/sonora/) · [Source code](https://github.com/mitunmanav/sonora) · [Performance tests](https://github.com/mitunmanav/sonora/blob/master/docs/perf/2026-11-05.md)
 
-See my [GitHub activity](https://github.com/mitunmanav?tab=overview) for contributions and recent work.
+### GitHub stats
+
+<p>
+<a href="https://github.com/mitunmanav?tab=overview#js-contribution-activity">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stats-still.svg">
+    <img src="./assets/stats.svg" width="100%" alt="GitHub stats: 50 stars all time; 941 commits, 144 pull requests and 39 issues in the past year.">
+  </picture>
+</a>
+</p>
+
+All-time stars and activity from the past year.
+
+### Weekly contributions
+
+<p>
+<a href="https://github.com/mitunmanav?tab=overview#js-contribution-activity"><img src="./assets/weekly.svg" width="100%" alt="Weekly contributions: Nov 8: 95; Nov 15: 73; Nov 22: 4; Nov 29: 166; Dec 6: 75; Dec 13: 67; Dec 20: 223; Dec 27: 70."></a>
+</p>
+
+Each building is one week. Gold marks the current week. [View activity on GitHub](https://github.com/mitunmanav?tab=overview#js-contribution-activity)
