@@ -30,7 +30,7 @@ I built Sonora so my TV would open straight to my apps. It’s a lightweight hom
 <a href="https://github.com/mitunmanav?tab=overview#js-contribution-activity">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stats-still.svg">
-    <img src="./assets/stats.svg" width="100%" alt="GitHub stats: 56 stars all time; 945 commits, 144 pull requests and 39 issues in the past year.">
+    <img src="./assets/stats.svg" width="100%" alt="GitHub stats: 62 stars all time; 945 commits, 149 pull requests and 39 issues in the past year.">
   </picture>
 </a>
 </p>
@@ -40,7 +40,7 @@ All-time stars and activity from the past year.
 ### Weekly contributions
 
 <p>
-<a href="https://github.com/mitunmanav?tab=overview#js-contribution-activity"><img src="./assets/weekly.svg" width="100%" alt="Weekly contributions: Nov 8: 95; Nov 15: 73; Nov 22: 4; Nov 29: 166; Dec 6: 75; Dec 13: 67; Dec 20: 223; Dec 27: 74."></a>
+<a href="https://github.com/mitunmanav?tab=overview#js-contribution-activity"><img src="./assets/weekly.svg" width="100%" alt="Weekly contributions: Nov 8: 95; Nov 15: 73; Nov 22: 4; Nov 29: 166; Dec 6: 75; Dec 13: 67; Dec 20: 223; Dec 27: 79."></a>
 </p>
 
 Each building is one week. Gold marks the current week. [View activity on GitHub](https://github.com/mitunmanav?tab=overview#js-contribution-activity)
