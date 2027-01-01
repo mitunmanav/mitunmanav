@@ -67,9 +67,9 @@
     <text x="20" y="132" fill="#b8dcff" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="14">Dec 20</text>
   </g>
 <g transform="translate(487 0)">
-    <rect y="80" width="40" height="32" fill="url(#current)"/>
-    <rect y="80" width="40" height="2" fill="#ffc180"/>
-    <g stroke="#221938" stroke-width="0.85" paint-order="stroke"><g transform="translate(20 65) scale(1.9) translate(-5.5 -3.5)" fill="#fff3cf"><use href="#n9" x="0"/><use href="#n3" x="6"/></g></g>
+    <rect y="74" width="40" height="38" fill="url(#current)"/>
+    <rect y="74" width="40" height="2" fill="#ffc180"/>
+    <g stroke="#221938" stroke-width="0.85" paint-order="stroke"><g transform="translate(20 59) scale(1.9) translate(-8.5 -3.5)" fill="#fff3cf"><use href="#n1" x="0"/><use href="#n1" x="6"/><use href="#n1" x="12"/></g></g>
     <text x="20" y="132" fill="#ffc180" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="14">Dec 27</text>
   </g>
 </svg>
